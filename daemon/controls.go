@@ -1442,7 +1442,7 @@ func (p *AppPlayer) skipNext(track *connectpb.ContextTrack) error {
 
 // maxConsecutiveUnplayableSkips caps how many refused/restricted tracks advanceNext will skip
 // past in a row before stopping, so a fully-gated context can't loop forever.
-const maxConsecutiveUnplayableSkips = 50
+const maxConsecutiveUnplayableSkips = 5
 
 // advanceNext moves to the next track and starts it, reporting through then
 // whether there was one. A run of unplayable tracks is walked forward, bounded
